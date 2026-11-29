@@ -7,6 +7,8 @@
 CoppeliaSim 上でベルトコンベアを動かし、流れてくる赤い箱と青い箱を UR5 ロボットアームが吸着して、色ごとのレーンへ振り分けます。箱の生成、搬送、センサーによる検出、ロボットの動作、仕分けの判定、結果の評価までを Python（ZeroMQ Remote API）で自動化します。
 
 > **現在の状況**：Step 1〜8 の基本機能（Stop-and-Pick 方式の連続自動運転と Vision Sensor による色判定）を実装済みです。設計は [`docs/design.md`](docs/design.md) を参照してください。
+>
+> **発表スライド**：[`docs/slides/demo_presentation.pptx`](docs/slides/demo_presentation.pptx)（デモの流れ、ロボットの構成、運動学・軌跡生成・動力学、評価）
 
 ---
 
@@ -146,7 +148,9 @@ Python からは次の Alias でオブジェクトを参照します。シーン
 coppeliasim-conveyor-sorting/
 ├── docs/
 │   ├── design.md            # 設計書
-│   └── windows.md           # Windows 11 のセットアップ手順
+│   ├── windows.md           # Windows 11 のセットアップ手順
+│   └── slides/
+│       └── demo_presentation.pptx  # 発表スライド
 ├── docker/Dockerfile        # Python 実行環境
 ├── docker-compose.yml       # lab サービス（ホストの CoppeliaSim に接続）
 ├── .devcontainer/           # VS Code Dev Container 設定
